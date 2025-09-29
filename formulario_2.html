@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Formulario de Registro</h2>
+    <form action="pagina_destino.php" method="post"></form>
+    <form action="#" method="post">
+    <table border="0" cellpadding="5" cellpadding="0">
+        <tr>
+            <td><label for="nombres">Nombres:</label></td>
+            <td><input type="text" name="nombres" id="nombres" required></td>
+        </tr>
+        <!-- Número de cédula -->
+        <tr>
+            <td><label for="cedula">Número de cédula:</label></td>
+            <td><input type="number" id="cedula" name="cedula" required></td>
+        </tr>
+        <!--F. de nacimiento-->
+        <tr>
+            <td><label for="fecha de nacimiento--">Fecha de Nacimiento:</label></td>
+            <td><input type="date" id="fecha" name="fecha" required></td>
+        </tr>
+        <!--Ciudad-->
+        <tr>
+        <td><label for="ciudad">Ciudad:</label></td>
+        <td><input type="text" id="ciudad" name="ciudad" required></td>
+        </tr>
+        <!-- Correo -->
+      <tr>
+        <td><label for="correo">Correo:</label></td>
+        <td><input type="email" id="correo" name="correo" required></td>
+      </tr>
+
+      <!-- Teléfono -->
+      <tr>
+        <td><label for="telefono">Teléfono:</label></td>
+        <td><input type="tel" id="telefono" name="telefono" required></td>
+      </tr>
+
+      <!-- Dirección -->
+      <tr>
+        <td><label for="direccion">Dirección:</label></td>
+        <td><textarea id="direccion" name="direccion" rows="3" cols="30"></textarea></td>
+      </tr>
+
+      <!-- Estado Civil -->
+      <tr>
+        <td><label for="estado_civil">Estado civil:</label></td>
+        <td>
+          <select id="estado_civil" name="estado_civil">
+            <option value="">Seleccione...</option>
+            <option value="soltero">Soltero/a</option>
+            <option value="casado">Casado/a</option>
+            <option value="divorciado">Divorciado/a</option>
+            <option value="viudo">Viudo/a</option>
+          </select>
+        </td>
+      </tr>
+      <!-- Etnia -->
+      <tr>
+        <td><label for="etnia">Etnia:</label></td>
+        <td>
+          <select id="etnia" name="etnia">
+            <option value="">Seleccione...</option>
+            <option value="mestizo">Mestizo/a</option>
+            <option value="indigena">Indígena</option>
+            <option value="afrodescendiente">Afrodescendiente</option>
+            <option value="blanco">Blanco/a</option>
+            <option value="otro">Otro</option>
+          </select>
+        </td>
+      </tr>
+
+      <!-- Género -->
+      <tr>
+        <td>Género:</td>
+        <td>
+          <input type="radio" id="masculino" name="genero" value="masculino">
+          <label for="masculino">Masculino</label>
+          <input type="radio" id="femenino" name="genero" value="femenino">
+          <label for="femenino">Femenino</label>
+          <input type="radio" id="otro" name="genero" value="otro">
+          <label for="otro">Otro</label>
+        </td>
+      </tr>
+
+      <!-- Hábitos -->
+      <tr>
+        <td>Hábitos:</td>
+        <td>
+          <input type="checkbox" id="fuma" name="habitos" value="fuma">
+          <label for="fuma">Fuma</label>
+          <input type="checkbox" id="alcohol" name="habitos" value="alcohol">
+          <label for="alcohol">Toma alcohol</label>
+          <input type="checkbox" id="drogas" name="habitos" value="drogas">
+          <label for="drogas">Consume drogas</label>
+          <input type="checkbox" id="no toma" name="habitos" value="no toma">
+          <label for="no toma">No Toma</label>
+        </td>
+      </tr>
+      <!-- Botones -->
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Enviar">
+          <input type="reset" value="Limpiar">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
